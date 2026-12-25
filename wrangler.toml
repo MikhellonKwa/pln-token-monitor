@@ -1,0 +1,20 @@
+name = "electricity"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[ai]
+binding = "AI"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "electricity"
+database_id = "YOUR_DATABASE_ID"
+
+[vars]
+# match this to the data center of your Tuya project
+TUYA_HOST = "https://openapi-sg.iotbing.com"
+DEVICES = "Computer:DEVICE_ID,System:DEVICE_ID"
+ALWAYS_ON = "none"
